@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coulomb N-Body — 5000 Particles</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; overflow: hidden; font-family: monospace; }
+    canvas { display: block; }
+    #info {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      color: rgba(180,200,255,0.75);
+      font-size: 12px;
+      pointer-events: none;
+      text-shadow: 0 0 8px rgba(100,150,255,0.6);
+      line-height: 1.6;
+      user-select: none;
+    }
+    #mode-badge {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 2px 8px;
+      border-radius: 3px;
+      font-size: 11px;
+      background: rgba(40,80,180,0.4);
+      border: 1px solid rgba(80,140,255,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div id="info">
+    <div>Coulomb N-Body Simulator</div>
+    <div id="stats">5000 Particles · 0 FPS</div>
+    <div id="mode-badge">GPU Direct O(n²)</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

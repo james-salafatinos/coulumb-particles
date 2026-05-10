@@ -1,0 +1,17 @@
+{
+  "name": "coulomb-particles",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "three": "^0.170.0",
+    "lil-gui": "^0.19.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0"
+  }
+}
